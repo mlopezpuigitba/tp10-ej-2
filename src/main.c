@@ -8,7 +8,7 @@ int main(void) {
     // Genera un número entre 0.0 y 1.0
     float x = (float)rand() / RAND_MAX;
 
-    printf("ssssPunto A (0.0 - 1.0): %f\n", x);
+    printf("Punto A (0.0 - 1.0): %f\n", x);
 
     return EXIT_SUCCESS;
 }
